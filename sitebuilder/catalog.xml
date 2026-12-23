@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Catalog SYSTEM "http://store.yahoo.com/doc/dtd/Catalog.dtd">
+<Catalog StoreID="yhst-81022546911140" StoreName="smileyorchids.com" PublishTimestamp="1228763399">
+  <Table ID="vandas">
+    <TableField ID="product-url" Type="text"/>
+    <TableField ID="name" Type="text"/>
+    <TableField ID="sale-price" Type="numbers"/>
+    <TableField ID="taxable" Type="yes-no"/>
+    <TableField ID="ship-weight" Type="numbers"/>
+    <TableField ID="price" Type="numbers"/>
+    <TableField ID="orderable" Type="orderable"/>
+    <TableField ID="code" Type="text"/>
+  </Table>
+  <Table ID="item.">
+    <TableField ID="gift-certificate" Type="yes-no"/>
+    <TableField ID="product-url" Type="text"/>
+    <TableField ID="headline" Type="med-text"/>
+    <TableField ID="name" Type="text"/>
+    <TableField ID="sale-price" Type="numbers"/>
+    <TableField ID="inset" Type="image"/>
+    <TableField ID="description" Type="med-text"/>
+    <TableField ID="keywords" Type="med-text"/>
+    <TableField ID="taxable" Type="yes-no"/>
+    <TableField ID="label" Type="med-text"/>
+    <TableField ID="page-title" Type="text"/>
+    <TableField ID="ship-weight" Type="numbers"/>
+    <TableField ID="price" Type="numbers"/>
+    <TableField ID="caption" Type="big-text"/>
+    <TableField ID="image" Type="image"/>
+    <TableField ID="orderable" Type="orderable"/>
+    <TableField ID="options" Type="med-text"/>
+    <TableField ID="download" Type="file"/>
+    <TableField ID="icon" Type="image"/>
+    <TableField ID="code" Type="text"/>
+    <TableField ID="abstract" Type="med-text"/>
+  </Table>
+  <Item ID="v01" TableID="item.">
+    <ItemField TableFieldID="description" Value=""/>
+    <ItemField TableFieldID="name" Value="vandas"/>
+    <ItemField TableFieldID="download" Value=""/>
+    <ItemField TableFieldID="abstract" Value=""/>
+    <ItemField TableFieldID="label" Value=""/>
+    <ItemField TableFieldID="orderable" Value=""/>
+    <ItemField TableFieldID="product-url" Value="http://www.smileyorchids.com/product"/>
+    <ItemField TableFieldID="taxable" Value="t"/>
+    <ItemField TableFieldID="headline" Value=""/>
+    <ItemField TableFieldID="keywords" Value=""/>
+    <ItemField TableFieldID="inset" Value=""/>
+    <ItemField TableFieldID="code" Value="v01"/>
+    <ItemField TableFieldID="icon" Value=""/>
+    <ItemField TableFieldID="caption" Value=""/>
+    <ItemField TableFieldID="sale-price" Value=""/>
+    <ItemFieldOptions TableFieldID="options">
+      <Option Key="size">
+        <OptionValue Value="blooming"/>
+        <OptionValue Value="flowering"/>
+      </Option>
+      <Option Key="price">
+        <OptionValue Value="25"/>
+        <OptionValue Value="35"/>
+      </Option>
+    </ItemFieldOptions>
+    <ItemField TableFieldID="image" Value=""/>
+    <ItemField TableFieldID="ship-weight" Value=""/>
+    <ItemField TableFieldID="page-title" Value=""/>
+    <ItemField TableFieldID="gift-certificate" Value=""/>
+    <ItemField TableFieldID="price" Value=""/>
+  </Item>
+  <Item ID="v02" TableID="item.">
+    <ItemField TableFieldID="description" Value=""/>
+    <ItemField TableFieldID="name" Value="vandas"/>
+    <ItemField TableFieldID="download" Value=""/>
+    <ItemField TableFieldID="abstract" Value=""/>
+    <ItemField TableFieldID="label" Value=""/>
+    <ItemField TableFieldID="orderable" Value="t"/>
+    <ItemField TableFieldID="product-url" Value="http://www.smileyorchids.com/product"/>
+    <ItemField TableFieldID="taxable" Value="t"/>
+    <ItemField TableFieldID="headline" Value=""/>
+    <ItemField TableFieldID="keywords" Value=""/>
+    <ItemField TableFieldID="inset" Value=""/>
+    <ItemField TableFieldID="code" Value="v02"/>
+    <ItemField TableFieldID="icon" Value=""/>
+    <ItemField TableFieldID="caption" Value=""/>
+    <ItemField TableFieldID="sale-price" Value=""/>
+    <ItemFieldOptions TableFieldID="options"/>
+    <ItemField TableFieldID="image" Value=""/>
+    <ItemField TableFieldID="ship-weight" Value=""/>
+    <ItemField TableFieldID="page-title" Value=""/>
+    <ItemField TableFieldID="gift-certificate" Value=""/>
+    <ItemField TableFieldID="price" Value="20"/>
+  </Item>
+  <Item ID="v03" TableID="item.">
+    <ItemField TableFieldID="description" Value=""/>
+    <ItemField TableFieldID="name" Value="vandas"/>
+    <ItemField TableFieldID="download" Value=""/>
+    <ItemField TableFieldID="abstract" Value=""/>
+    <ItemField TableFieldID="label" Value=""/>
+    <ItemField TableFieldID="orderable" Value="t"/>
+    <ItemField TableFieldID="product-url" Value="http://www.smileyorchids.com/product"/>
+    <ItemField TableFieldID="taxable" Value="t"/>
+    <ItemField TableFieldID="headline" Value=""/>
+    <ItemField TableFieldID="keywords" Value=""/>
+    <ItemField TableFieldID="inset" Value=""/>
+    <ItemField TableFieldID="code" Value="v03"/>
+    <ItemField TableFieldID="icon" Value=""/>
+    <ItemField TableFieldID="caption" Value=""/>
+    <ItemField TableFieldID="sale-price" Value=""/>
+    <ItemFieldOptions TableFieldID="options"/>
+    <ItemField TableFieldID="image" Value=""/>
+    <ItemField TableFieldID="ship-weight" Value=""/>
+    <ItemField TableFieldID="page-title" Value=""/>
+    <ItemField TableFieldID="gift-certificate" Value=""/>
+    <ItemField TableFieldID="price" Value="5"/>
+  </Item>
+  <Item ID="v04" TableID="item.">
+    <ItemField TableFieldID="description" Value=""/>
+    <ItemField TableFieldID="name" Value="vandas"/>
+    <ItemField TableFieldID="download" Value=""/>
+    <ItemField TableFieldID="abstract" Value=""/>
+    <ItemField TableFieldID="label" Value=""/>
+    <ItemField TableFieldID="orderable" Value="t"/>
+    <ItemField TableFieldID="product-url" Value="http://www.smileyorchids.com/product"/>
+    <ItemField TableFieldID="taxable" Value="t"/>
+    <ItemField TableFieldID="headline" Value=""/>
+    <ItemField TableFieldID="keywords" Value=""/>
+    <ItemField TableFieldID="inset" Value=""/>
+    <ItemField TableFieldID="code" Value="v04"/>
+    <ItemField TableFieldID="icon" Value=""/>
+    <ItemField TableFieldID="caption" Value=""/>
+    <ItemField TableFieldID="sale-price" Value=""/>
+    <ItemFieldOptions TableFieldID="options"/>
+    <ItemField TableFieldID="image" Value=""/>
+    <ItemField TableFieldID="ship-weight" Value=""/>
+    <ItemField TableFieldID="page-title" Value=""/>
+    <ItemField TableFieldID="gift-certificate" Value=""/>
+    <ItemField TableFieldID="price" Value="25"/>
+  </Item>
+  <Item ID="v05" TableID="item.">
+    <ItemField TableFieldID="description" Value=""/>
+    <ItemField TableFieldID="name" Value="vandas"/>
+    <ItemField TableFieldID="download" Value=""/>
+    <ItemField TableFieldID="abstract" Value=""/>
+    <ItemField TableFieldID="label" Value=""/>
+    <ItemField TableFieldID="orderable" Value="t"/>
+    <ItemField TableFieldID="product-url" Value="http://www.smileyorchids.com/product"/>
+    <ItemField TableFieldID="taxable" Value="t"/>
+    <ItemField TableFieldID="headline" Value=""/>
+    <ItemField TableFieldID="keywords" Value=""/>
+    <ItemField TableFieldID="inset" Value=""/>
+    <ItemField TableFieldID="code" Value="v05"/>
+    <ItemField TableFieldID="icon" Value=""/>
+    <ItemField TableFieldID="caption" Value=""/>
+    <ItemField TableFieldID="sale-price" Value=""/>
+    <ItemFieldOptions TableFieldID="options"/>
+    <ItemField TableFieldID="image" Value=""/>
+    <ItemField TableFieldID="ship-weight" Value=""/>
+    <ItemField TableFieldID="page-title" Value=""/>
+    <ItemField TableFieldID="gift-certificate" Value=""/>
+    <ItemField TableFieldID="price" Value="20"/>
+  </Item>
+  <Item ID="v06" TableID="item.">
+    <ItemField TableFieldID="description" Value=""/>
+    <ItemField TableFieldID="name" Value="vandas"/>
+    <ItemField TableFieldID="download" Value=""/>
+    <ItemField TableFieldID="abstract" Value=""/>
+    <ItemField TableFieldID="label" Value=""/>
+    <ItemField TableFieldID="orderable" Value="t"/>
+    <ItemField TableFieldID="product-url" Value="http://www.smileyorchids.com/product"/>
+    <ItemField TableFieldID="taxable" Value="t"/>
+    <ItemField TableFieldID="headline" Value=""/>
+    <ItemField TableFieldID="keywords" Value=""/>
+    <ItemField TableFieldID="inset" Value=""/>
+    <ItemField TableFieldID="code" Value="v06"/>
+    <ItemField TableFieldID="icon" Value=""/>
+    <ItemField TableFieldID="caption" Value=""/>
+    <ItemField TableFieldID="sale-price" Value=""/>
+    <ItemFieldOptions TableFieldID="options">
+      <Option Key="size">
+        <OptionValue Value="small"/>
+        <OptionValue Value="large"/>
+      </Option>
+    </ItemFieldOptions>
+    <ItemField TableFieldID="image" Value=""/>
+    <ItemField TableFieldID="ship-weight" Value=""/>
+    <ItemField TableFieldID="page-title" Value=""/>
+    <ItemField TableFieldID="gift-certificate" Value=""/>
+    <ItemField TableFieldID="price" Value="30"/>
+  </Item>
+  <Item ID="v07" TableID="item.">
+    <ItemField TableFieldID="description" Value=""/>
+    <ItemField TableFieldID="name" Value="vandas"/>
+    <ItemField TableFieldID="download" Value=""/>
+    <ItemField TableFieldID="abstract" Value=""/>
+    <ItemField TableFieldID="label" Value=""/>
+    <ItemField TableFieldID="orderable" Value="t"/>
+    <ItemField TableFieldID="product-url" Value="http://www.smileyorchids.com/product"/>
+    <ItemField TableFieldID="taxable" Value="t"/>
+    <ItemField TableFieldID="headline" Value=""/>
+    <ItemField TableFieldID="keywords" Value=""/>
+    <ItemField TableFieldID="inset" Value=""/>
+    <ItemField TableFieldID="code" Value="v07"/>
+    <ItemField TableFieldID="icon" Value=""/>
+    <ItemField TableFieldID="caption" Value=""/>
+    <ItemField TableFieldID="sale-price" Value=""/>
+    <ItemFieldOptions TableFieldID="options"/>
+    <ItemField TableFieldID="image" Value=""/>
+    <ItemField TableFieldID="ship-weight" Value=""/>
+    <ItemField TableFieldID="page-title" Value=""/>
+    <ItemField TableFieldID="gift-certificate" Value=""/>
+    <ItemField TableFieldID="price" Value="25"/>
+  </Item>
+  <Item ID="v08" TableID="item.">
+    <ItemField TableFieldID="description" Value=""/>
+    <ItemField TableFieldID="name" Value="vandas"/>
+    <ItemField TableFieldID="download" Value=""/>
+    <ItemField TableFieldID="abstract" Value=""/>
+    <ItemField TableFieldID="label" Value=""/>
+    <ItemField TableFieldID="orderable" Value="t"/>
+    <ItemField TableFieldID="product-url" Value="http://www.smileyorchids.com/product"/>
+    <ItemField TableFieldID="taxable" Value="t"/>
+    <ItemField TableFieldID="headline" Value=""/>
+    <ItemField TableFieldID="keywords" Value=""/>
+    <ItemField TableFieldID="inset" Value=""/>
+    <ItemField TableFieldID="code" Value="v08"/>
+    <ItemField TableFieldID="icon" Value=""/>
+    <ItemField TableFieldID="caption" Value=""/>
+    <ItemField TableFieldID="sale-price" Value=""/>
+    <ItemFieldOptions TableFieldID="options"/>
+    <ItemField TableFieldID="image" Value=""/>
+    <ItemField TableFieldID="ship-weight" Value=""/>
+    <ItemField TableFieldID="page-title" Value=""/>
+    <ItemField TableFieldID="gift-certificate" Value=""/>
+    <ItemField TableFieldID="price" Value="25"/>
+  </Item>
+  <Item ID="v09" TableID="item.">
+    <ItemField TableFieldID="description" Value=""/>
+    <ItemField TableFieldID="name" Value="vandas"/>
+    <ItemField TableFieldID="download" Value=""/>
+    <ItemField TableFieldID="abstract" Value=""/>
+    <ItemField TableFieldID="label" Value=""/>
+    <ItemField TableFieldID="orderable" Value="t"/>
+    <ItemField TableFieldID="product-url" Value="http://www.smileyorchids.com/product"/>
+    <ItemField TableFieldID="taxable" Value="t"/>
+    <ItemField TableFieldID="headline" Value=""/>
+    <ItemField TableFieldID="keywords" Value=""/>
+    <ItemField TableFieldID="inset" Value=""/>
+    <ItemField TableFieldID="code" Value="v09"/>
+    <ItemField TableFieldID="icon" Value=""/>
+    <ItemField TableFieldID="caption" Value=""/>
+    <ItemField TableFieldID="sale-price" Value=""/>
+    <ItemFieldOptions TableFieldID="options"/>
+    <ItemField TableFieldID="image" Value=""/>
+    <ItemField TableFieldID="ship-weight" Value=""/>
+    <ItemField TableFieldID="page-title" Value=""/>
+    <ItemField TableFieldID="gift-certificate" Value=""/>
+    <ItemField TableFieldID="price" Value="35"/>
+  </Item>
+</Catalog>
